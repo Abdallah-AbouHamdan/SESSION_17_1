@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Space Defenders</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-header">
+      <div class="game-title">🚀 SPACE DEFENDERS 🚀</div>
+      <div class="game-stats">
+        <div class="stat">Score: <span id="score">0</span></div>
+        <div class="stat">Lives: <span id="lives">3</span></div>
+        <div class="stat">Level: <span id="level">1</span></div>
+      </div>
+    </div>
+
+    <div class="game-container" id="gameContainer">
+      <div class="stars"></div>
+      <div class="player" id="player"></div>
+
+      <div class="game-over" id="gameOver">
+        <h2>GAME OVER</h2>
+        <p>Final Score: <span id="finalScore">0</span></p>
+        <button class="restart-btn" onclick="restartGame()">Play Again</button>
+      </div>
+    </div>
+
+    <div class="controls">
+      <p><strong>Controls:</strong></p>
+      <p>← → Arrow Keys: Move Ship | Spacebar: Shoot</p>
+      <p>Defend Earth from the alien invasion!</p>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
